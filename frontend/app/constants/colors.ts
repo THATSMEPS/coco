@@ -1,0 +1,15 @@
+export const Colors = {
+  cocoa: '#140B07',
+  gold: '#C5A021',
+  cream: '#F8F4F0',
+  espresso: '#25160F',
+  darkCocoa: '#1a0f0a',
+  lightGold: '#d4af37',
+  white: '#FFFFFF',
+  black: '#000000',
+  gray: '#666666',
+  lightGray: '#CCCCCC',
+  success: '#4CAF50',
+  error: '#F44336',
+  warning: '#FF9800',
+};
